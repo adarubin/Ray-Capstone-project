@@ -1,0 +1,2 @@
+mode,mean_zone_latency,max_zone_latency,max_mean_ratio,zones_completed_on_time,fallbacks_used,total_tick_latency,late_ignored,duplicates_ignored
+blocking,0.1738549816608429,3.842979669570923,22.104512812108112,200,0,55.89357948303223,0,0

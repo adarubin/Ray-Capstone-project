@@ -1,0 +1,10 @@
+{
+    "mode": "blocking",
+    "max_inflight_zones": 10,
+    "tick_timeout_s": 1.0,
+    "completion_fraction": 0.75,
+    "slow_zone_fraction": 0.1,
+    "slow_zone_sleep_s": 1.0,
+    "max_ticks": 10,
+    "seed": 42
+}

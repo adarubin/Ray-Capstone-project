@@ -1,0 +1,17 @@
+name: 22971-ray
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.12
+  - numpy
+  - pandas
+  - pyarrow
+  - scikit-learn
+  - matplotlib
+  - seaborn
+  - ipykernel
+  - pip
+  - pip:
+      - optuna
+      - ray[default,data]
